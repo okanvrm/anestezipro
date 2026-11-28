@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Anestezi Pro: Adult &amp; Pediatri — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    /* Renk Paleti ve Aydınlık / Karanlık Tema Değişkenleri */
+    :root {
+      --bg: #f4f7fa;
+      --card: #ffffff;
+      --inner: #ebf1f6;
+      --ink: #0f172a;
+      --mute: #475569;
+      --line: #cbd5e1;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #080d14;
+        --card: #101826;
+        --inner: #192536;
+        --ink: #f1f5f9;
+        --mute: #9aaec5;
+        --line: #263449;
+        --primary: #38bdf8;
+        --primary-soft: #102f42;
+        --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Yapışkan Üst Bilgi Çubuğu */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--card);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 16px;
+      backdrop-filter: blur(8px);
+    }
+
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--mute);
+    }
+
+    /* Dil Seçici Düğmeler */
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--inner);
+      color: var(--ink);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      min-height: 38px;
+    }
+
+    .lang-btn.active,
+    .lang-btn:hover {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* Ana İçerik ve Kart Yapısı */
+    main {
+      max-width: 820px;
+      margin: 20px auto 60px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .doc-badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+    }
+
+    .meta {
+      font-size: 12.5px;
+      color: var(--mute);
+      margin: 0 0 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 16px;
+      font-weight: 750;
+      color: var(--primary);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--mute);
+      padding: 20px 16px 40px;
+      border-top: 1px solid var(--line);
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 18px;
+      }
+      h2 {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sabit Üst Başlık ve Dil Değiştirici -->
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>Anestezi Pro: Adult &amp; Pediatri</h1>
+        <p>Gizlilik Politikası &bull; Privacy Policy</p>
+      </div>
+      <nav class="lang-nav" aria-label="Dil Seçimi / Language Selection">
+        <button type="button" class="lang-btn active" id="btn-all" onclick="setLang('all')">TR + EN</button>
+        <button type="button" class="lang-btn" id="btn-tr" onclick="setLang('tr')">🇹🇷 Türkçe</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">🇬🇧 English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== TÜRKÇE GİZLİLİK POLİTİKASI ==================== -->
+    <section class="card" id="section-tr">
+      <span class="doc-badge">Türkçe &bull; Gizlilik Politikası</span>
+      <h2>Gizlilik Politikası</h2>
+      <p class="meta">Son Güncelleme: 28 Kasım 2026 &bull; Geliştirici: Okan VERİM &bull; İletişim: <a href="mailto:okanverimgm@gmail.com">okanverimgm@gmail.com</a></p>
+
+      <h3>1. Genel Bakış ve Veri Minimizasyonu İlkesi</h3>
+      <p><strong>Anestezi Pro: Adult &amp; Pediatri</strong> ("Uygulama"), sağlık profesyonellerinin gizliliğini ve hasta mahremiyetini korumak üzere veri minimizasyonu ilkesiyle tasarlanmıştır. Uygulamayı kullanmak için kullanıcı hesabı oluşturmanız, oturum açmanız veya kimlik bilgilerinizi paylaşmanız gerekmez.</p>
+
+      <h3>2. İşlenen ve Cihazda Saklanan Veriler</h3>
+      <ul>
+        <li><strong>Anlık Cihaz İçi Klinik Hesaplamalar (Kilo ve Yaş):</strong> Hesaplama araçlarına girdiğiniz hasta kilosu ve hasta yaşı bilgileri kalıcı depolama alanında (LocalStorage) saklanmaz; yalnızca <strong>hesaplama sırasında cihaz belleğinde geçici olarak işlenir</strong>. Bu veriler hiçbir harici sunucuya gönderilmez, kaydedilmez ve üçüncü taraflarla paylaşılmaz.</li>
+        <li><strong>Cihaz İçi Yerel Depolama (LocalStorage):</strong> Tema tercihi, favori ilaç seçimleri, isteğe bağlı profil adı/unvanı, yerel deneme başlangıç zaman damgası ve günlük ücretsiz oturum sayaçları <strong>yalnızca kendi cihazınızın yerel depolama alanında (LocalStorage)</strong> saklanır. Bu verilere geliştirici erişemez ve bu veriler tarafımızca sunuculara aktarılmaz.</li>
+        <li><strong>Doğrudan Hasta Tanımlayıcıları:</strong> Uygulama; hasta adı, kimlik numarası veya dosya numarası gibi doğrudan tanımlayıcıları istemez, toplamaz ve sunucularında saklamaz.</li>
+        <li><strong>Deneme Süresi ve Abonelik / Satın Alma Doğrulaması (RevenueCat):</strong> İlk 7 günlük ücretsiz deneme süreci cihazınızda yerel olarak başlar ve otomatik bir ödeme ya da abonelik başlatmaz. Mağaza faturalandırma anahtarları yapılandırıldığında, abonelik altyapı sağlayıcımız <strong>RevenueCat</strong>, uygulamaya özgü anonim bir kullanıcı kimliğini <strong>uygulama açılışında Pro erişimini kontrol etmek için işler</strong>. Satın alma (<strong>Aylık Pro</strong>, <strong>Yıllık Pro</strong> veya <strong>Ömür Boyu Erişim</strong>) veya geri yükleme yapıldığında, ilgili mağaza işlem bilgileri de <strong>Apple App Store</strong>, <strong>Google Play</strong> ve <strong>RevenueCat</strong> tarafından doğrulama amacıyla işlenir. Kredi kartı veya ödeme yöntemi bilgileriniz geliştiriciye asla iletilmez.</li>
+        <li><strong>İletişim ve Geri Bildirim Verileri:</strong> "Bize Ulaşın" bölümünü kullandığınızda girdiğiniz ad, konu ve mesaj metni cihazınızdaki e-posta uygulamasına aktarılır. E-postayı göndermeyi tercih etmeniz halinde e-posta adresiniz ve mesaj içeriğiniz yalnızca destek talebinizi yanıtlamak amacıyla kullanılır. Destek mesajlarında kesinlikle hastaya ait tanımlayıcı bilgi paylaşmayınız.</li>
+      </ul>
+
+      <h3>3. Reklam, Analitik ve Üçüncü Taraf Takibi</h3>
+      <p>Uygulama içerisinde <strong>hiçbir reklam ağı bulunmaz</strong>. Kullanıcı davranışları reklam amacıyla izlenmez, cihazlar arası takip (IDFA / Advertising ID) yapılmaz ve hiçbir kullanıcı verisi üçüncü taraflara veya veri simsarlarına satılmaz.</p>
+
+      <h3>4. Veri Saklama ve Silme Talepleri</h3>
+      <ul>
+        <li><strong>Cihaz İçi Veriler ve Sistem Yedeklemeleri:</strong> Cihazınızda tutulan yerel uygulama verilerini (tema, favoriler, isteğe bağlı profil adı vb.) cihazınızın veya tarayıcınızın sistem ayarları üzerinden uygulama verilerini temizleyerek ya da uygulamayı cihazınızdan kaldırarak silebilirsiniz. Android ve iOS gibi işletim sistemlerinde kullanıcı tarafından etkinleştirilmiş bulut yedekleme hizmetleri (ör. Android Otomatik Yedekleme veya iCloud Yedekleme) açıksa, yerel uygulama verileri cihazınızın yedekleme ayarları kapsamında korunabilir.</li>
+        <li><strong>Destek Yazışmaları ve Satın Alma Kayıtları:</strong> Destek e-postaları ve satın alma doğrulama kayıtları; destek taleplerinin yanıtlanması, devam eden Pro erişiminin ve satın alımları geri yükleme işlevinin sürdürülmesi ile yürürlükteki muhasebe ve mağaza yükümlülüklerinin karşılanması için gereken süre boyunca saklanır.</li>
+        <li><strong>Silme Talebi Süreci:</strong> Silme talebinizi <a href="mailto:okanverimgm@gmail.com">okanverimgm@gmail.com</a> adresine e-posta ile iletebilirsiniz. Kaydınızı bulmak için gerekirse sizden ek bilgi isteriz.</li>
+      </ul>
+
+      <h3>5. Çocukların Gizliliği</h3>
+      <p>Uygulama yalnızca yetkili yetişkin sağlık profesyonellerine yönelik bir klinik referans aracıdır ve 18 yaşın altındaki bireylere yönelik değildir.</p>
+
+      <h3>6. Politika Değişiklikleri ve İletişim</h3>
+      <p>Bu Gizlilik Politikası zaman zaman güncellenebilir. Güncellemeler bu sayfada yayımlandığı anda yürürlüğe girer. Her türlü soru ve gizlilik talebiniz için: <a href="mailto:okanverimgm@gmail.com">okanverimgm@gmail.com</a></p>
+    </section>
+
+    <!-- ==================== ENGLISH PRIVACY POLICY ==================== -->
+    <section class="card" id="section-en">
+      <span class="doc-badge">English &bull; Privacy Policy</span>
+      <h2>Privacy Policy</h2>
+      <p class="meta">Last Updated: November 28, 2026 &bull; Developer: Okan VERİM &bull; Contact: <a href="mailto:okanverimgm@gmail.com">okanverimgm@gmail.com</a></p>
+
+      <h3>1. Overview &amp; Data Minimization</h3>
+      <p><strong>Anestezi Pro: Adult &amp; Pediatri</strong> ("the App") is engineered around data minimization principles to protect healthcare professionals' privacy and patient confidentiality. You are not required to create an account, sign in, or submit personal identification details to use the App.</p>
+
+      <h3>2. Data Processed and Stored on Device</h3>
+      <ul>
+        <li><strong>Transient On-Device Clinical Calculations (Weight &amp; Age):</strong> Patient weight and patient age entered into the calculators are not saved to persistent storage (LocalStorage); they are <strong>processed transiently in device memory only during calculation</strong>. These inputs are never saved to disk or transmitted to external servers.</li>
+        <li><strong>On-Device Local Storage (LocalStorage):</strong> Theme preference, favorite medication selections, optional clinician profile name/title, the local trial start timestamp, and daily free session counters are stored <strong>exclusively in your device's local storage (LocalStorage)</strong>. This data is never uploaded to our servers or accessed by the developer.</li>
+        <li><strong>Direct Patient Identifiers:</strong> The App does not request, collect, or store on external servers direct patient identifiers such as patient names, national ID numbers, or medical record numbers.</li>
+        <li><strong>Free Trial vs. Subscription &amp; Purchase Verification (RevenueCat):</strong> The initial 7-day free trial starts locally on your device upon first launch and does not initiate an automatic billing charge or subscription. When store billing is configured, our subscription infrastructure provider <strong>RevenueCat</strong> processes an app-specific anonymous user identifier <strong>at app launch to check Pro entitlement status</strong>. When a purchase (<strong>Monthly Pro</strong>, <strong>Annual Pro</strong>, or <strong>Lifetime Access</strong>) or restore is initiated, relevant store transaction details are also processed by <strong>Apple App Store</strong>, <strong>Google Play</strong>, and <strong>RevenueCat</strong> for verification. Your credit card or payment details are never shared with the developer.</li>
+        <li><strong>Support &amp; Feedback Communications:</strong> When using the "Contact Us" feature, the name, subject, and message you enter are passed to your device's default email client. If you choose to send the email, your email address and message content are used solely to respond to your inquiry. Please never include patient-identifiable information in support messages.</li>
+      </ul>
+
+      <h3>3. Advertising, Analytics &amp; Third-Party Tracking</h3>
+      <p>The App contains <strong>no third-party advertising SDKs</strong>. We do not track user behavior for advertising purposes, do not access cross-app tracking identifiers (IDFA / Advertising ID), and never sell or rent data to data brokers.</p>
+
+      <h3>4. Data Retention &amp; Deletion Requests</h3>
+      <ul>
+        <li><strong>On-Device Data &amp; OS Cloud Backups:</strong> You can remove locally stored app data (theme, favorites, optional profile name, etc.) by clearing app storage through your device or browser system settings, or by uninstalling the App. Please note that on operating systems such as Android or iOS, if OS-level cloud backup services (e.g., Android Auto Backup or iCloud Backup) are enabled on your device, local app data may be retained until cleared from your device's backup settings.</li>
+        <li><strong>Support Emails &amp; Purchase Records:</strong> Support emails and purchase verification records are retained only as long as required to resolve inquiries, maintain ongoing Pro entitlement and restore functionality, and comply with applicable store and tax/accounting obligations.</li>
+        <li><strong>Deletion Request Process:</strong> You may submit a deletion request via email to <a href="mailto:okanverimgm@gmail.com">okanverimgm@gmail.com</a>. If needed to locate your record, we will ask you for additional information.</li>
+      </ul>
+
+      <h3>5. Children's Privacy</h3>
+      <p>The App is intended exclusively for licensed adult healthcare professionals and is not directed at individuals under the age of 18.</p>
+
+      <h3>6. Changes &amp; Contact</h3>
+      <p>We may update this Privacy Policy from time to time. Changes take effect immediately upon posting on this page. For questions or privacy requests, contact: <a href="mailto:okanverimgm@gmail.com">okanverimgm@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Okan VERİM &bull; Anestezi Pro: Adult &amp; Pediatri
+  </footer>
+
+  <script>
+    /**
+     * Dil görünümünü değiştirir: 'all' (TR + EN), 'tr' (Sadece Türkçe), 'en' (Sadece İngilizce)
+     */
+    function setLang(lang) {
+      try {
+        const tr = document.getElementById('section-tr');
+        const en = document.getElementById('section-en');
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+          btn.classList.remove('active');
+        });
+        const activeBtn = document.getElementById('btn-' + lang);
+        if (activeBtn) {
+          activeBtn.classList.add('active');
+        }
+
+        if (lang === 'tr') {
+          tr.classList.remove('hidden');
+          en.classList.add('hidden');
+          document.documentElement.lang = 'tr';
+        } else if (lang === 'en') {
+          en.classList.remove('hidden');
+          tr.classList.add('hidden');
+          document.documentElement.lang = 'en';
+        } else {
+          tr.classList.remove('hidden');
+          en.classList.remove('hidden');
+          document.documentElement.lang = 'tr';
+        }
+      } catch (err) {
+        console.error('Dil değiştirme hatası:', err);
+      }
+    }
+
+    // URL parametresi (?lang=tr veya ?lang=en) ile başlangıç dilini ayarlama
+    window.addEventListener('DOMContentLoaded', function () {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const initialLang = params.get('lang');
+        if (initialLang === 'tr' || initialLang === 'en' || initialLang === 'all') {
+          setLang(initialLang);
+        }
+      } catch (err) {
+        // Parametre okunamazsa varsayılan TR + EN görünümü korunur
+      }
+    });
+  </script>
+</body>
+</html>
